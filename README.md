@@ -29,6 +29,17 @@ This project analyzes customer churn patterns and customer segments to understan
 
 These are descriptive findings from the project's summary files. They show associations in the analyzed data and do not, by themselves, establish causes of churn.
 
+## Project Workflow
+
+1. **Data Loading** – Loaded the customer churn dataset using Pandas.
+2. **Data Understanding** – Reviewed dataset structure, columns, and data types.
+3. **Data Cleaning** – Checked data quality and prepared the data for analysis.
+4. **Exploratory Data Analysis (EDA)** – Compared churned and non-churned customers.
+5. **Customer Segmentation** – Analyzed and ranked customer segments based on churn rates.
+6. **Insight Generation** – Identified important churn patterns and summarized business findings.
+7. **Output Preparation** – Exported comparison, insight, and segment summary files as CSV.
+
+
 ## Analysis Objectives
 - Analyze customer churn patterns.
 - Compare churned and non-churned customer characteristics.
