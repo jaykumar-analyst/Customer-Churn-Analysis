@@ -1,7 +1,7 @@
 # Customer Churn Analysis
 
 ## Project Overview
-This project focuses on analyzing customer churn data to identify customer behavior, compare churn patterns, and understand which customer segments have higher churn.
+This project analyzes customer churn patterns and customer segments to understand which groups have relatively higher churn rates.
 
 ## Tools & Technologies
 - Python
@@ -13,21 +13,31 @@ This project focuses on analyzing customer churn data to identify customer behav
 
 | File | Description |
 |---|---|
-| `Comparison.csv` | Comparison of churn patterns |
-| `Insight_Summary.csv` | Summary of key analytical insights |
-| `Churn_Final.csv` | Final churn analysis dataset |
-| `Segment_Ranking.csv` | Ranking of customer segments |
-| `Segment_Summary.csv` | Summary of customer segments |
+| `churn_comparison.csv` | Compares average customer attributes for churned and non-churned customers |
+| `churn_insight_summary.csv` | Summarizes the groups with the highest churn rates across selected categories |
+| `customer_churn_final.csv` | Final customer-level analysis dataset |
+| `customer_segment_ranking.csv` | Ranks customer segments by churn rate |
+| `customer_segment_summary.csv` | Summarizes customer counts, charges, tenure, satisfaction, and churn by segment |
+
+## Key Business Insights
+
+- **Contract:** Month-to-month customers have the highest churn rate among contract groups at **24.22%**.
+- **Customer satisfaction:** The low-satisfaction group has the highest churn rate among satisfaction groups at **14.97%**.
+- **Tenure:** Customers with **0–12 months** of tenure have the highest churn rate among tenure groups at **10.41%**.
+- **Customer segment:** The **High Risk** segment has the highest segment churn rate at **12.62%** (461 churned customers out of 3,653).
+- **Payment method:** Electronic-check customers have the highest churn rate among payment-method groups at **10.24%**.
+
+These are descriptive findings from the project's summary files. They show associations in the analyzed data and do not, by themselves, establish causes of churn.
 
 ## Analysis Objectives
 - Analyze customer churn patterns.
-- Compare customer segments.
-- Identify high-churn segments.
-- Summarize important business insights.
-- Support data-driven decision-making.
+- Compare churned and non-churned customer characteristics.
+- Evaluate churn across customer groups.
+- Rank customer segments by churn rate.
+- Summarize findings that can support customer-retention discussions.
 
 ## Project Outcome
-The analysis provides an overview of customer churn patterns and segment-level findings to help understand customer retention.
+The project provides a structured summary of churn patterns and segment-level differences to support further investigation of customer retention.
 
 ## Author
 **Jaykumar Patel**
