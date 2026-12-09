@@ -15,6 +15,7 @@ This project analyzes customer churn patterns and customer segments to understan
 
 | File | Description |
 |---|---|
+| `Customer_Churn_&_Retention_Analysis.ipynb` | Python notebook containing the customer churn analysis |
 | `churn_comparison.csv` | Compares average customer attributes for churned and non-churned customers |
 | `churn_insight_summary.csv` | Summarizes the groups with the highest churn rates across selected categories |
 | `customer_churn_final.csv` | Final customer-level analysis dataset |
