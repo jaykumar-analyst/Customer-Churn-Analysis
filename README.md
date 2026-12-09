@@ -7,6 +7,8 @@ This project analyzes customer churn patterns and customer segments to understan
 - Python
 - Pandas
 - NumPy
+- Matplotlib
+- Seaborn
 - Data Analysis
 
 ## Project Files
@@ -29,6 +31,31 @@ This project analyzes customer churn patterns and customer segments to understan
 
 These are descriptive findings from the project's summary files. They show associations in the analyzed data and do not, by themselves, establish causes of churn.
 
+## Visualizations
+
+The following charts were created using Python, Matplotlib, and Seaborn.
+
+### Customer Churn Distribution
+![Customer churn distribution](images/churn%20distribution.png)
+
+### Churn Rate by Contract Group
+![Churn rate by contract group](images/churn%20rate%20by%20contract%20group.png)
+
+### Churn Rate by Tenure Group
+![Churn rate by tenure group](images/churn%20rate%20by%20tenure%20group.png)
+
+### Churn Rate by Payment Method
+![Churn rate by payment method](images/Churn%20Rate%20by%20Payment%20Method.png)
+
+### Churn Rate by Monthly Charge Group
+![Churn rate by monthly charge group](images/Churn%20Rate%20by%20Monthly%20Charge%20Group.png)
+
+### Correlation Heatmap
+![Correlation heatmap](images/heatmap.png)
+
+### Churn State
+![Churn state chart](images/churn%20state.png)
+
 ## Project Workflow
 
 1. **Data Loading** – Loaded the customer churn dataset using Pandas.
@@ -38,7 +65,6 @@ These are descriptive findings from the project's summary files. They show assoc
 5. **Customer Segmentation** – Analyzed and ranked customer segments based on churn rates.
 6. **Insight Generation** – Identified important churn patterns and summarized business findings.
 7. **Output Preparation** – Exported comparison, insight, and segment summary files as CSV.
-
 
 ## Analysis Objectives
 - Analyze customer churn patterns.
