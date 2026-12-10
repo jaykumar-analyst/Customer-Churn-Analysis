@@ -58,6 +58,12 @@ The following charts were created using Python, Matplotlib, and Seaborn.
 ### Churn State
 ![Churn state chart](images/churn%20state.png)
 
+### Senior Citizen Churn Rate
+![Senior citizen churn rate](images/senior%20citizen%20churn%20rate.png)
+
+### Tenure vs. Monthly Charge
+![Tenure versus monthly charge](images/tenure%20vs%20monthly%20chrage.png)
+
 ## Project Workflow
 
 1. **Data Loading** – Loaded the customer churn dataset using Pandas.
