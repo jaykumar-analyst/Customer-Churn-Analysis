@@ -1,7 +1,8 @@
 # Customer Churn Analysis
 
 ## Project Overview
-This project analyzes customer churn patterns and customer segments to understand which groups have relatively higher churn rates.
+
+A Python-based customer churn and retention analysis project that explores customer behaviour, compares churn patterns across key customer groups, and summarizes segment-level differences. The analysis uses Pandas and NumPy for data preparation and analysis, and Matplotlib and Seaborn to communicate findings through visualizations. It includes a Jupyter notebook, supporting CSV summaries, and selected charts to help identify customer groups with comparatively higher churn rates and support further retention investigation.
 
 ## Tools & Technologies
 - Python
