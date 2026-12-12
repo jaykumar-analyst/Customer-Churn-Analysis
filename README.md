@@ -1,41 +1,49 @@
-# Customer Churn Analysis
+# Customer Churn & Retention Analysis — Python
 
 ## Project Overview
 
-A Python-based customer churn and retention analysis project that explores customer behaviour, compares churn patterns across key customer groups, and summarizes segment-level differences. The analysis uses Pandas and NumPy for data preparation and analysis, and Matplotlib and Seaborn to communicate findings through visualizations. It includes a Jupyter notebook, supporting CSV summaries, and selected charts to help identify customer groups with comparatively higher churn rates and support further retention investigation.
+A data analysis project focused on exploring customer churn and retention patterns. Using Python, I compared churned and non-churned customers, examined churn rates across customer groups, and summarized segment-level patterns to identify areas for further retention investigation.
 
 ## Tools & Technologies
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Data Analysis
 
-## Project Files
+- **Programming:** Python
+- **Data analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn
+- **Environment:** Jupyter Notebook
 
-| File | Description |
-|---|---|
-| `Customer_Churn_&_Retention_Analysis.ipynb` | Python notebook containing the customer churn analysis |
-| `churn_comparison.csv` | Compares average customer attributes for churned and non-churned customers |
-| `churn_insight_summary.csv` | Summarizes the groups with the highest churn rates across selected categories |
-| `customer_churn_final.csv` | Final customer-level analysis dataset |
-| `customer_segment_ranking.csv` | Ranks customer segments by churn rate |
-| `customer_segment_summary.csv` | Summarizes customer counts, charges, tenure, satisfaction, and churn by segment |
+## Quick Access
 
-## Key Business Insights
+- [Open the complete Jupyter Notebook](Customer_Churn_%26_Retention_Analysis.ipynb)
+- [View project visualizations](images/)
+- [View churn comparison results](churn_comparison.csv)
+- [View churn insight summary](churn_insight_summary.csv)
+- [View customer segment ranking](customer_segment_ranking.csv)
+- [View customer segment summary](customer_segment_summary.csv)
+- [View final customer-level analysis dataset](customer_churn_final.csv)
 
-- **Contract:** Month-to-month customers have the highest churn rate among contract groups at **24.22%**.
-- **Customer satisfaction:** The low-satisfaction group has the highest churn rate among satisfaction groups at **14.97%**.
-- **Tenure:** Customers with **0–12 months** of tenure have the highest churn rate among tenure groups at **10.41%**.
-- **Customer segment:** The **High Risk** segment has the highest segment churn rate at **12.62%** (461 churned customers out of 3,653).
-- **Payment method:** Electronic-check customers have the highest churn rate among payment-method groups at **10.24%**.
+## Analysis Workflow
 
-These are descriptive findings from the project's summary files. They show associations in the analyzed data and do not, by themselves, establish causes of churn.
+1. **Data loading:** Loaded the customer dataset using Pandas.
+2. **Data understanding:** Reviewed the dataset structure, columns, and data types.
+3. **Data preparation:** Checked data quality and prepared the data for analysis.
+4. **Exploratory data analysis:** Compared churned and non-churned customers.
+5. **Group analysis:** Examined churn patterns across contract, tenure, satisfaction, payment method, and other customer groups.
+6. **Customer segmentation:** Summarized and ranked customer segments by churn rate.
+7. **Insight generation:** Exported comparison, insight, and segment summaries as CSV files and created visualizations.
+
+## Key Findings
+
+- **Contract:** Month-to-month customers had a churn rate of **24.22%**, the highest among the contract groups analyzed.
+- **Customer satisfaction:** The low-satisfaction group had a churn rate of **14.97%**, the highest among the satisfaction groups analyzed.
+- **Tenure:** Customers in the **0–12 months** tenure group had a churn rate of **10.41%**, the highest among the tenure groups analyzed.
+- **Customer segment:** The **High Risk** segment had a churn rate of **12.62%** (461 churned customers out of 3,653).
+- **Payment method:** Electronic-check customers had a churn rate of **10.24%**, the highest among the payment-method groups analyzed.
+
+These findings describe patterns in the analyzed dataset. They indicate associations and should not be interpreted as proof that any factor causes customer churn.
 
 ## Visualizations
 
-The following charts were created using Python, Matplotlib, and Seaborn.
+The charts below were created using Matplotlib and Seaborn.
 
 ### Customer Churn Distribution
 ![Customer churn distribution](images/churn%20distribution.png)
@@ -64,27 +72,24 @@ The following charts were created using Python, Matplotlib, and Seaborn.
 ### Tenure vs. Monthly Charge
 ![Tenure versus monthly charge](images/tenure%20vs%20monthly%20chrage.png)
 
-## Project Workflow
+## Project Files
 
-1. **Data Loading** – Loaded the customer churn dataset using Pandas.
-2. **Data Understanding** – Reviewed dataset structure, columns, and data types.
-3. **Data Cleaning** – Checked data quality and prepared the data for analysis.
-4. **Exploratory Data Analysis (EDA)** – Compared churned and non-churned customers.
-5. **Customer Segmentation** – Analyzed and ranked customer segments based on churn rates.
-6. **Insight Generation** – Identified important churn patterns and summarized business findings.
-7. **Output Preparation** – Exported comparison, insight, and segment summary files as CSV.
-
-## Analysis Objectives
-- Analyze customer churn patterns.
-- Compare churned and non-churned customer characteristics.
-- Evaluate churn across customer groups.
-- Rank customer segments by churn rate.
-- Summarize findings that can support customer-retention discussions.
+| File | Description |
+|---|---|
+| [Customer_Churn_&_Retention_Analysis.ipynb](Customer_Churn_%26_Retention_Analysis.ipynb) | Notebook containing the analysis |
+| [churn_comparison.csv](churn_comparison.csv) | Comparison of selected attributes for churned and non-churned customers |
+| [churn_insight_summary.csv](churn_insight_summary.csv) | Summary of groups with higher churn rates |
+| [customer_churn_final.csv](customer_churn_final.csv) | Final customer-level analysis dataset |
+| [customer_segment_ranking.csv](customer_segment_ranking.csv) | Customer segments ranked by churn rate |
+| [customer_segment_summary.csv](customer_segment_summary.csv) | Summary metrics by customer segment |
+| [images/](images/) | Exported charts used in this README |
 
 ## Project Outcome
-The project provides a structured summary of churn patterns and segment-level differences to support further investigation of customer retention.
+
+This project demonstrates a Python-based workflow for customer churn analysis, exploratory data analysis, customer segmentation, data visualization, and communicating business findings. The results can support further investigation and discussion of customer-retention strategies.
 
 ## Author
-**Jaykumar Patel**
 
-Aspiring Data Analyst
+**Jaykumar Patel**  
+Aspiring Data Analyst  
+[GitHub Profile](https://github.com/jaykumar-analyst)
