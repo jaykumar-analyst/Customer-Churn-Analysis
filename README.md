@@ -53,10 +53,10 @@ Charts created with Matplotlib and Seaborn:
 ### Churn rate by contract group
 ![Churn rate by contract group](images/churn%20rate%20by%20contract%20group.png)
 
-### Churn rate by age group
-![Churn rate by age group](images/churn%20rate%20by%20age%20group.png)
+### Senior citizen churn rate
+![Senior citizen churn rate](images/senior%20citizen%20churn%20rate.png)
 
-The notebook also exports a separate tenure-group chart when it is rerun with the source CSV.
+This replaces the previous age-group chart with the existing senior-citizen comparison chart in the repository.
 
 ### Churn rate by payment method
 ![Churn rate by payment method](images/Churn%20Rate%20by%20Payment%20Method.png)
@@ -69,9 +69,6 @@ The notebook also exports a separate tenure-group chart when it is rerun with th
 
 ### Monthly charges by churn status
 ![Monthly charges by churn status](images/monthly%20charges%20by%20churn%20status.png)
-
-### Senior citizen churn rate
-![Senior citizen churn rate](images/senior%20citizen%20churn%20rate.png)
 
 ### Tenure vs. monthly charge
 ![Tenure vs monthly charge](images/tenure%20vs%20monthly%20charges.png)
@@ -93,7 +90,7 @@ The notebook expects a source file named `customer_churn_1M.csv` in the runtime 
 
 To rerun the notebook, obtain the source data from a source that permits your intended use and upload it to your notebook environment. The dataset source and licence have not yet been verified, so this repository does not provide a download link or redistribute the source CSV. Do not publish personal, confidential, or otherwise restricted customer-level information.
 
-**Git history and privacy note:** The repository history has been rewritten to a single clean commit, retaining the current project files only. The notebook's saved outputs are cleared, and no customer-level source or derived CSV is present in the current version. Anyone with an older local clone should clone the repository again. GitHub may retain cached views or unreachable objects for a period; if sensitive information was exposed, contact GitHub Support to request removal of cached data.
+**Git history and privacy note:** The repository history has been rewritten to begin with a new clean root commit, retaining the current project files only. The notebook's saved outputs are cleared, and no customer-level source or derived CSV is present in the current version. Anyone with an older local clone should clone the repository again. GitHub may retain cached views or unreachable objects for a period; if sensitive information was exposed, contact GitHub Support to request removal of cached data.
 
 ## What This Project Demonstrates
 
