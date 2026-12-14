@@ -91,9 +91,9 @@ The notebook also exports a separate tenure-group chart when it is rerun with th
 
 The notebook expects a source file named `customer_churn_1M.csv` in the runtime environment. The original customer-level dataset is not included in this repository. Only aggregate analysis outputs are published in the current branch.
 
-To rerun the notebook, obtain the source data from a source that permits your intended use and upload it to your notebook environment. The original dataset source and licence have not been independently verified. Do not publish personal, confidential, or otherwise restricted customer-level information.
+To rerun the notebook, obtain the source data from a source that permits your intended use and upload it to your notebook environment. The dataset source and licence have not yet been verified, so this repository does not provide a download link or redistribute the source CSV. Do not publish personal, confidential, or otherwise restricted customer-level information.
 
-**Git history and privacy note:** Notebook cell outputs have been cleared from the current version so sample customer rows are no longer displayed. A customer-level derived CSV was also removed from the current branch. Older commits may still contain prior notebook outputs or customer-level files; deleting files from the latest version does not remove them from Git history. A history rewrite would be required to purge them completely.
+**Git history and privacy note:** The repository history has been rewritten to a single clean commit, retaining the current project files only. The notebook's saved outputs are cleared, and no customer-level source or derived CSV is present in the current version. Anyone with an older local clone should clone the repository again. GitHub may retain cached views or unreachable objects for a period; if sensitive information was exposed, contact GitHub Support to request removal of cached data.
 
 ## What This Project Demonstrates
 
