@@ -56,8 +56,6 @@ Charts created with Matplotlib and Seaborn:
 ### Senior citizen churn rate
 ![Senior citizen churn rate](images/senior%20citizen%20churn%20rate.png)
 
-This replaces the previous age-group chart with the existing senior-citizen comparison chart in the repository.
-
 ### Churn rate by payment method
 ![Churn rate by payment method](images/Churn%20Rate%20by%20Payment%20Method.png)
 
