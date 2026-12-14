@@ -1,0 +1,5 @@
+customer_segment,total_customers,churned_customers,churn_rate
+High Risk,3653,461,12.62
+Standard,19957,2005,10.05
+Loyal,8864,871,9.83
+High Value,10563,962,9.11

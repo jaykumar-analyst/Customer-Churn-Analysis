@@ -1,0 +1,5 @@
+customer_segment,total_customers,churned_customers,avg_monthly_charge,avg_tenure,avg_satisfaction,churn_rate
+High Risk,3653,461,107.72,5.65,4.17,12.62
+High Value,10563,962,108.02,34.66,6.17,9.11
+Loyal,8864,871,70.45,44.95,6.15,9.83
+Standard,19957,2005,77.92,9.2,6.52,10.05
